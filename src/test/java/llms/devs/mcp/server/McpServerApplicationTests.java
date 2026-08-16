@@ -33,6 +33,10 @@ class McpServerApplicationTests {
         //HttpClientSseClientTransport transport = new HttpClientSseClientTransport(baseUrl);
         McpClientTransport transport = HttpClientStreamableHttpTransport
                 .builder(baseUrl)
+                // TODO: OAuth2 Client
+                //.httpRequestCustomizer(requestBuilder -> {
+                //    requestBuilder.header("Authorization", "Bearer " + yourAuthToken);
+                //})
                 .endpoint("/mcp")
                 .build();
 
