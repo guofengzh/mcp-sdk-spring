@@ -19,8 +19,8 @@
         <java.version>25</java.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <spring-boot.version>4.1.0</spring-boot.version>
-        <mcp.java.sdk.version>2.0.0</mcp.java.sdk.version>
+        <spring-boot.version>4.1.2</spring-boot.version>
+        <mcp.java.sdk.version>2.2.0</mcp.java.sdk.version>
 
         <maven-compiler-plugin.version>3.15.0</maven-compiler-plugin.version>
         <maven-resource-plugin.version>3.4.0</maven-resource-plugin.version>
