@@ -19,8 +19,8 @@
         <java.version>25</java.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <spring-boot.version>4.1.2</spring-boot.version>
-        <mcp.java.sdk.version>2.2.0</mcp.java.sdk.version>
+        <spring-boot.version>4.2.0</spring-boot.version>
+        <mcp.java.sdk.version>2.2.1</mcp.java.sdk.version>
 
         <maven-compiler-plugin.version>3.15.0</maven-compiler-plugin.version>
         <maven-resource-plugin.version>3.4.0</maven-resource-plugin.version>
@@ -47,7 +47,7 @@
         <dependency>
             <groupId>io.modelcontextprotocol.sdk</groupId>
             <artifactId>mcp</artifactId>
-            <version>2.0.0</version>
+            <version>${mcp.java.sdk.version}</version>
         </dependency>
         <dependency>
             <groupId>io.projectreactor</groupId>
@@ -56,22 +56,10 @@
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
-            <version>1.18.46</version>
-        </dependency>
-        <dependency>
-            <groupId>org.slf4j</groupId>
-            <artifactId>slf4j-api</artifactId>
-            <version>2.0.18</version>
-        </dependency>
-        <dependency>
-            <groupId>ch.qos.logback</groupId>
-            <artifactId>logback-classic</artifactId>
-            <version>1.5.38</version>
         </dependency>
         <dependency>
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter</artifactId>
-            <version>6.1.2</version>
             <scope>test</scope>
         </dependency>
         <dependency>
